@@ -30,8 +30,10 @@
 <ul>
 <li>app use: which tabs you open, and whether you sign in with Google or Apple;</li>
 <li>onboarding: which step was shown, whether it was skipped or completed, and how you heard about Balance if you tell us;</li>
-<li>tasks: when a task is created, whether it is work or personal, repeats, has a time or a reminder, when a task or goal session is closed, and the first day with both work and personal tasks closed;</li>
-<li>goals: when a goal plan is requested or could not be created and the type of error, when a goal is created, and whether it is a work or personal goal;</li>
+<li>tasks: when a task is created, whether it is work or personal, repeats, has a time or a reminder, when a task or goal session is closed, skipped or moved and by how many days, and the first day with both work and personal tasks closed;</li>
+<li>Not closed: when you open this screen and from where, how many tasks and sessions are not closed, and how many you dealt with and how many are left;</li>
+<li>goals: when a goal plan is requested or could not be created and the type of error, when a goal is created, completed, archived, restored or deleted, whether it is a work or personal goal, and how many of its sessions are done out of the total;</li>
+<li>sprints: when a sprint is started or stopped and for how many days, but not the reason you write;</li>
 <li>contracts: when one is created, signed, kept, let go or shared, and how many days it took;</li>
 <li>Moments: when a button is added or removed and when one is tapped (in the app or in the widget, and the position of the button), but not what the button is called;</li>
 <li>notes: when a note or a group is created, which built-in template is used, how many of its sections are filled in, and the format and style of a shared picture;</li>
@@ -41,7 +43,7 @@
 <li>notifications: whether you allow them, and when you open the app from a reminder;</li>
 <li>subscription: when the subscription screen is opened or closed and from where, which plan you choose, when a purchase is started, cancelled, fails or is restored, when a free trial or subscription starts, and whether you are on the free plan, a trial or Premium.</li>
 </ul>
-<p>Events never include the text you write (such as task, goal, contract or button names, or notes), and they are not linked to your account, email or name: we do not set a user ID. Both services tell installations apart by a random identifier of the app installation. This applies in guest mode too. We do not use the advertising identifier.</p>
+<p>Events never include the text you write (such as task, goal, contract or button names, sprint reasons, or notes), and they are not linked to your account, email or name: we do not set a user ID. Both services tell installations apart by a random identifier of the app installation. This applies in guest mode too. We do not use the advertising identifier.</p>
 <p>Together with the events, <strong>PostHog</strong> receives app installs, updates, opens and closes, and technical data: app version, device model, screen size, system version, language and region, time zone, type of network connection and, on Android, the mobile operator. It does not record your screen. We do not use PostHog to determine your location from the IP address, and IP addresses are not stored with the events. <strong>Firebase</strong> also collects standard data automatically, such as app installs and opens, app version, device model, system version, language and approximate location derived from the IP address.</p>
 <p><strong>App configuration.</strong> The app downloads settings from Firebase Remote Config, for example to turn a feature on or off. For this Firebase receives an installation identifier and basic app and device information, such as the app version, language and country.</p>
 <p><strong>Notifications.</strong> Task reminders, the daily wrap-up, focus timer alerts, the reminder before a free trial ends and the number on the app icon are scheduled on your device. They send no data to us or to anyone else. A task reminder shows the name of the task, so it may be visible on your lock screen.</p>
